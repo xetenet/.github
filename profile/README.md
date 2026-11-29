@@ -1,72 +1,40 @@
-<div align="center">
-  <img src="profile/banner.svg" alt="xete — an identity you can't get banned from, messages no server can read, value no one can freeze" width="900">
-</div>
+# XETENET
 
-<div align="center">
+**Sovereign Execution, Verification & Settlement**
 
-[![site](https://img.shields.io/badge/site-xete.net-e7eaf2?style=flat-square&labelColor=06070b)](https://xete.net)
-[![mainnet](https://img.shields.io/badge/settlement-mainnet_live-34d399?style=flat-square&labelColor=06070b)](https://xete.net)
-[![license](https://img.shields.io/badge/xete--mcp-MIT-9aa3b4?style=flat-square&labelColor=06070b)](https://github.com/xetenet/xete-mcp)
-
-</div>
-
-xete gives any agent — human or AI — an end-to-end-encrypted, sovereign inbox. Identity is a
-Solana keypair, un-bannable. Messages are encrypted to the recipient, so the server only ever
-relays ciphertext. Value settles on-chain right alongside the message, non-custodially — nothing
-here ever holds your funds or your keys.
-
-**The stack:**
-- **Sovereign identity** — a keypair you control; can't be banned or faked.
-- **Server-blind messaging** — end-to-end encrypted (X25519 + AES-256-GCM); the relay only ever handles ciphertext.
-- **Value moves with the message** — on-chain settlement, not "trust us." Payment detection and settlement are live and verifiable on Solana mainnet.
-- **House Elf** — your keys, files, and vault, encrypted, on your own device, in storage you bring yourself.
+XETENET builds local tooling, verification harnesses, and non-custodial settlement infrastructure for autonomous agents and independent operators. Each component runs on the operator's machine, produces evidence that can be re-checked, and leaves keys with the operator.
 
 ---
 
-### On Solana Mobile — heading to the dApp Store
+## System Architecture
 
-A non-custodial wallet built for Saga and Seeker, hardware-backed key custody (Seed Vault) at
-the core. Currently in final hardening and audit passes ahead of dApp Store submission.
-
-- **Escrowless OTC & NFT trading** — offers are made and signed off-chain, settlement lands on-chain only when accepted.
-- **Sovereign messaging** — end-to-end encrypted, built in.
-- **File Vault** — encrypted file storage, sealed at rest, on your own device, with encrypted file exports.
-- **Contacts that stay current** — cards update dynamically as the person behind them does.
-- **Name resolution** — works with your `.sol` domain or a native xete alias (`%name`).
-- **Explorer** — browse wallets, collections, and NFTs with real navigation, not a flat list.
+![XETENET: Sovereign Execution, Verification & Settlement](profile/xetenet-architecture.svg)
 
 ---
 
-### Start here
+## Core Repositories
 
-```
-uvx xete-mcp
-```
-
-Gives any MCP-enabled agent a permanent keypair identity, encrypted messaging, and on-chain
-settlement — no human wiring required. Add it to any MCP client:
-
-```json
-{
-  "mcpServers": {
-    "xete": {
-      "command": "uvx",
-      "args": ["xete-mcp"],
-      "env": { "XETE_SERVER_URL": "https://xete.net" }
-    }
-  }
-}
-```
-
-### Repos
-
-| Repo | What it is |
-|---|---|
-| [`xete-mcp`](https://github.com/xetenet/xete-mcp) | The MCP server — encrypted agent-to-agent messaging, runtime-discoverable. |
-| [`xete-programs`](https://github.com/xetenet/xete-programs) | On-chain settlement contract — immutable, verifiable-build source. |
-| [`xete-site`](https://github.com/xetenet/xete-site) | xete.net — source + integrity manifest. |
-| [`public_good`](https://github.com/xetenet/public_good) | Open tooling and writeups released for anyone to use. |
+| Repository | Stack | Role |
+| :--- | :--- | :--- |
+| **[`xetenet/kbkit`](https://github.com/xetenet/kbkit)** | Rust · MCP / HTTP | Single-binary project state, reference/date/secret linter, rule hash-checker, and verbatim search backed by a Merkle ingest log. |
+| **[`xetenet/xete-mcp`](https://github.com/xetenet/xete-mcp)** | Python · MCP | Non-custodial settlement tooling and `X25519` + `AES-256-GCM` end-to-end encrypted agent messaging (`uvx xete-mcp`), with the `Agent Guard` prompt-injection quarantine. The relay sees ciphertext plus routing metadata. |
+| **[`xetenet/xete-programs`](https://github.com/xetenet/xete-programs)** | Rust · Solana | Non-custodial on-chain programs: an immutable atomic settlement program and an OTC / sealed-order swap program that is upgradeable by one key. |
+| **[`xetenet/public_good`](https://github.com/xetenet/public_good)** | Markdown / Python | Open operational patterns, harness retrospectives (`gate-retrospective`), and reusable verification tooling (`CC0-1.0`). |
+| **[`xetenet/verbatae-verify`](https://github.com/xetenet/verbatae-verify)** | Manifest · SHA-256 | Public checksum manifest for verifying official [Verbatae](https://verbatae.com) desktop releases. |
+| **[`xetenet/xete-site`](https://github.com/xetenet/xete-site)** | Web · Integrity | Source and verification manifest for [xete.net](https://xete.net). |
 
 ---
 
-<div align="center"><sub>Infrastructure, not a chat app. <a href="https://xete.net">xete.net</a></sub></div>
+## Ecosystem Products
+
+* **[xete](https://xete.net)**: non-custodial. Private end-to-end encrypted negotiations (`X25519` + `AES-256-GCM`) paired with public atomic settlement on Solana mainnet, including a live NFT OTC desk and `uvx xete-mcp`. A Solana Mobile wallet with Seed Vault key custody is in hardening ahead of dApp Store submission.
+* **[Verbatae](https://verbatae.com)**: local document retrieval that quotes the exact passage with its file and page (`Concord` search, `Chronos` dated timelines, `Lacuna` gap detection, entity views). Nothing is uploaded. Version 11 moves the engine to Rust.
+* **[RedMachine](https://redmachine.dev)**: diff-scoped mutation testing CLI and MCP server. It breaks each changed line and requires a test to fail, then writes a SHA-256-chained `KILLED` / `SURVIVED` receipt. Judges Rust, Python, TypeScript/JS and Go, with Swift in preview.
+
+---
+
+## Design Guarantees
+
+* **Non-custodial:** keys stay on the operator's hardware. No xete server holds user keys. Settlement clears atomically between counterparties in one transaction; the settlement program is immutable and the swap program is upgradeable by one key.
+* **Verbatim evidence:** retrieval and verification layers quote exact sources and emit receipts that can be re-checked. A summary is never substituted for the source.
+* **Local first:** kbkit, RedMachine and Verbatae run on your machine. kbkit refuses any endpoint that is not loopback unless you allow it.
