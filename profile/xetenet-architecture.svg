@@ -21,13 +21,13 @@
 <!-- Top Header Band (y=24..96) -->
 <g transform="translate(48, 24)">
   <rect x="0" y="6" width="6" height="56" rx="3" fill="#58A6FF"/>
-  <text x="20" y="34" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.4">Xetenet — Sovereign Execution, Verification &amp; Settlement</text>
-  <text x="20" y="60" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15.5" font-weight="500">Zero-Trust Local Agent Control Plane · Deterministic Diff &amp; Forensic Proofs · Private E2EE Negotiations with Atomic On-Chain Settlement</text>
+  <text x="20" y="34" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.4">XETENET — Sovereign Execution, Verification &amp; Settlement</text>
+  <text x="20" y="60" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15.5" font-weight="500">Local Agent Tooling · Diff Mutation Receipts &amp; Verbatim Retrieval · Private E2EE Negotiations with Atomic On-Chain Settlement</text>
 </g>
 
-<g transform="translate(1816,42)"><rect width="111" height="28" rx="6" fill="#12261E" stroke="#23573A" stroke-width="1"/><text x="55.5" y="18.0" text-anchor="middle" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">ZERO CUSTODY</text></g>
-<g transform="translate(1937,42)"><rect width="170" height="28" rx="6" fill="#211933" stroke="#463173" stroke-width="1"/><text x="85.0" y="18.0" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">DETERMINISTIC PROOFS</text></g>
-<g transform="translate(2117,42)"><rect width="133" height="28" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="66.5" y="18.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">UNIFORM MCP BUS</text></g>
+<g transform="translate(1816,42)"><rect width="111" height="28" rx="6" fill="#12261E" stroke="#23573A" stroke-width="1"/><text x="55.5" y="18.0" text-anchor="middle" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">NON-CUSTODIAL</text></g>
+<g transform="translate(1937,42)"><rect width="170" height="28" rx="6" fill="#211933" stroke="#463173" stroke-width="1"/><text x="85.0" y="18.0" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">CHECKABLE RECEIPTS</text></g>
+<g transform="translate(2117,42)"><rect width="133" height="28" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="66.5" y="18.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">READ-ONLY MCP</text></g>
 <g transform="translate(2260,42)"><rect width="118" height="28" rx="6" fill="#161D27" stroke="#2D3746" stroke-width="1"/><text x="59.0" y="18.0" text-anchor="middle" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">LOCAL FIRST</text></g>
 
 <g transform="translate(48, 112)">
@@ -48,23 +48,23 @@
 <rect width="516" height="212" rx="8" fill="#1C2532" stroke="#313E50" stroke-width="1"/>
 <rect x="0" y="0" width="3" height="212" rx="1.5" fill="#3FB950"/>
 <text x="16" y="26" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">01</text>
-<text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Ciphertext Negotiation &amp; Agent Guard</text>
+<text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Encrypted Negotiation &amp; Untrusted-Text Labels</text>
 <text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">X25519 + AES-256-GCM end-to-end encrypted relay;</text>
-<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">zero plaintext pricing or terms visible to third parties.</text>
-<text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Inbound Agent Guard quarantine blocks prompt injection</text>
-<text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">before untrusted payloads enter local agent context.</text>
+<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">the relay sees sender, recipient, time and subject.</text>
+<text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Text written by a server or RPC endpoint is returned</text>
+<text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">under an untrusted label, apart from the client's own.</text>
 <g transform="translate(16,178)"><rect width="162" height="22" rx="6" fill="#12261E" stroke="#23573A" stroke-width="1"/><text x="81.0" y="15.0" text-anchor="middle" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">X25519 + AES-256-GCM</text></g>
-<g transform="translate(186,178)"><rect width="96" height="22" rx="6" fill="#2B2111" stroke="#5C451E" stroke-width="1"/><text x="48.0" y="15.0" text-anchor="middle" fill="#E3B341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Agent Guard</text></g>
+<g transform="translate(186,178)"><rect width="128" height="22" rx="6" fill="#2B2111" stroke="#5C451E" stroke-width="1"/><text x="64.0" y="15.0" text-anchor="middle" fill="#E3B341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Untrusted Label</text></g>
 </g>
 <g transform="translate(616,196)">
 <rect width="516" height="212" rx="8" fill="#1C2532" stroke="#313E50" stroke-width="1"/>
 <rect x="0" y="0" width="3" height="212" rx="1.5" fill="#3FB950"/>
 <text x="16" y="26" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">02</text>
 <text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Atomic On-Chain Settlement &amp; Live OTC</text>
-<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Immutable, non-custodial settlement program and an</text>
-<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">upgradeable OTC swap program. Delivery and payment</text>
-<text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">clear atomically in one transaction. In production:</text>
-<text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">live mainnet NFT OTC bilateral settlement desk.</text>
+<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Immutable settlement program: a deposit only the</text>
+<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">depositor and beneficiary keys can move. Upgradeable</text>
+<text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">OTC swap program: both legs clear in one transaction.</text>
+<text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">In production: live mainnet NFT OTC desk.</text>
 <g transform="translate(16,178)"><rect width="147" height="22" rx="6" fill="#12261E" stroke="#23573A" stroke-width="1"/><text x="73.5" y="15.0" text-anchor="middle" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Atomic Settlement</text></g>
 <g transform="translate(171,178)"><rect width="162" height="22" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="81.0" y="15.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Live Mainnet NFT OTC</text></g>
 </g>
@@ -72,11 +72,11 @@
 <rect width="520" height="212" rx="8" fill="#1C2532" stroke="#313E50" stroke-width="1"/>
 <rect x="0" y="0" width="3" height="212" rx="1.5" fill="#3FB950"/>
 <text x="16" y="26" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">03</text>
-<text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Sovereign Clients &amp; Hardware Enclave</text>
-<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Solana Mobile native app backed by hardware Seed Vault</text>
-<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">for isolated signing + user-supplied Helius RPC key.</text>
-<text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Full cross-surface parity across desktop House Elf,</text>
-<text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">browser Webmail, and autonomous uvx xete-mcp.</text>
+<text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Clients &amp; Hardware Key Custody</text>
+<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Solana Mobile app on the Solana dApp Store, with Seed</text>
+<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Vault signing and a user-supplied Helius RPC key.</text>
+<text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">One messaging key across desktop House Elf,</text>
+<text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">the browser inbox, and uvx xete-mcp.</text>
 <g transform="translate(16,178)"><rect width="154" height="22" rx="6" fill="#12261E" stroke="#23573A" stroke-width="1"/><text x="77.0" y="15.0" text-anchor="middle" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Hardware Seed Vault</text></g>
 <g transform="translate(178,178)"><rect width="118" height="22" rx="6" fill="#161D27" stroke="#2D3746" stroke-width="1"/><text x="59.0" y="15.0" text-anchor="middle" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">BYO Helius RPC</text></g>
 <g transform="translate(304,178)"><rect width="103" height="22" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="51.5" y="15.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">uvx xete-mcp</text></g>
@@ -88,16 +88,16 @@
   <text x="336" y="29" fill="#58A6FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700">Symmetric MCP Tooling</text>
 </g>
 
-<g transform="translate(2316,160)"><rect width="166" height="24" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="83.0" y="16.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">EXPLICIT OPT-IN ONLY</text></g>
+<g transform="translate(2316,160)"><rect width="166" height="24" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="83.0" y="16.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">IN DEVELOPMENT</text></g>
 <g transform="translate(1724,196)">
 <rect width="368" height="212" rx="8" fill="#1C2532" stroke="#313E50" stroke-width="1"/>
 <rect x="0" y="0" width="3" height="212" rx="1.5" fill="#58A6FF"/>
 <text x="16" y="26" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">01</text>
 <text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Tool Parity Across Models</text>
-<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Exposes exact local Workforce, kbkit,</text>
-<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">and Verbatae MCP surfaces to external</text>
+<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Planned: exposes the local kbkit</text>
+<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">and Verbatae MCP tools to external</text>
 <text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">frontier models on explicit operator</text>
-<text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">selection—zero bespoke glue code.</text>
+<text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">selection.</text>
 <g transform="translate(16,178)"><rect width="147" height="22" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="73.5" y="15.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Uniform MCP Schema</text></g>
 </g>
 <g transform="translate(2108,196)">
@@ -105,7 +105,7 @@
 <rect x="0" y="0" width="3" height="212" rx="1.5" fill="#58A6FF"/>
 <text x="16" y="26" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">02</text>
 <text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Dual-Stack A/B Benchmarking</text>
-<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Runs identical SHA-256 locked DAG</text>
+<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Planned: runs identical hash-locked</text>
 <text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">plans across local weights and cloud</text>
 <text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">baselines to measure pass-rate,</text>
 <text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">latency, and mutation-kill deltas.</text>
@@ -126,14 +126,14 @@
 <g transform="translate(48, 480)">
   <rect width="2464" height="376" rx="12" fill="#10151D" stroke="#3A5270" stroke-width="1.8"/>
   <text x="20" y="26" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">TIER 02 · LOCAL SOVEREIGN BOUNDARY · ZERO DEFAULT EGRESS</text>
-  <text x="2444" y="26" text-anchor="end" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Deterministic Orchestration · Bounded Context Windows · Local Memory Control</text>
+  <text x="2444" y="26" text-anchor="end" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Hash-Locked Plans · Bounded Context Windows · Local Memory Control</text>
 </g>
 
 
 <g transform="translate(64, 516)">
   <rect width="592" height="324" rx="10" fill="#161D27" stroke="#523E1D" stroke-width="1.5"/>
   <text x="20" y="30" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="800">Side Car Brain</text>
-  <text x="196" y="29" fill="#E3B341" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Operator Inbox &amp; Context Buffer</text>
+  <text x="196" y="29" fill="#E3B341" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Operator Inbox · In Development</text>
 </g>
 
 <g transform="translate(84,560)">
@@ -144,7 +144,7 @@
 <text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Workers park unresolved edge cases, approvals, and structured multiple-choice</text>
 <text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">decisions here instead of stalling pipelines or guessing silently.</text>
 <g transform="translate(16,90)"><rect width="176" height="22" rx="6" fill="#2B2111" stroke="#5C451E" stroke-width="1"/><text x="88.0" y="15.0" text-anchor="middle" fill="#E3B341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Human-in-the-Loop Gate</text></g>
-<g transform="translate(200,90)"><rect width="162" height="22" rx="6" fill="#161D27" stroke="#2D3746" stroke-width="1"/><text x="81.0" y="15.0" text-anchor="middle" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Zero Silent Guessing</text></g>
+<g transform="translate(200,90)"><rect width="162" height="22" rx="6" fill="#161D27" stroke="#2D3746" stroke-width="1"/><text x="81.0" y="15.0" text-anchor="middle" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Parked, Not Guessed</text></g>
 </g>
 <g transform="translate(84,696)">
 <rect width="552" height="128" rx="8" fill="#1C2532" stroke="#313E50" stroke-width="1"/>
@@ -160,22 +160,22 @@
 <g transform="translate(672, 516)">
   <rect width="1232" height="324" rx="10" fill="#161D27" stroke="#28466B" stroke-width="1.5"/>
   <text x="20" y="30" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="800">Workforce</text>
-  <text x="150" y="29" fill="#58A6FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700">Deterministic DAG Execution Harness</text>
+  <text x="150" y="29" fill="#58A6FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700">DAG Execution Harness · In Development</text>
 </g>
 
-<g transform="translate(1676,528)"><rect width="224" height="24" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="112.0" y="16.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">SHA-256 IMMUTABLE PLAN LOCKS</text></g>
+<g transform="translate(1676,528)"><rect width="224" height="24" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="112.0" y="16.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">HASH-LOCKED PLANS · NOT PUBLIC</text></g>
 <g transform="translate(692,560)">
 <rect width="388" height="264" rx="8" fill="#1C2532" stroke="#313E50" stroke-width="1"/>
 <rect x="0" y="0" width="3" height="264" rx="1.5" fill="#58A6FF"/>
 <text x="16" y="26" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">01</text>
-<text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Frozen Plan &amp; File Allowlists</text>
-<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Locks execution graphs via sha256(plan.json)</text>
+<text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Hash-Locked Plans</text>
+<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Locks each plan by the SHA-256 of its step list</text>
 <text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">before node dispatch; models cannot rewrite</text>
 <text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">their own acceptance criteria mid-run.</text>
-<text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Enforces strict per-node target_files write</text>
-<text x="16" y="128" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">boundaries and hard retry caps.</text>
-<g transform="translate(16,230)"><rect width="140" height="22" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="70.0" y="15.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">sha256(plan.json)</text></g>
-<g transform="translate(164,230)"><rect width="103" height="22" rx="6" fill="#161D27" stroke="#2D3746" stroke-width="1"/><text x="51.5" y="15.0" text-anchor="middle" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">target_files</text></g>
+<text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Hard retry caps bound every step.</text>
+<text x="16" y="128" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5"></text>
+<g transform="translate(16,230)"><rect width="140" height="22" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="70.0" y="15.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">plan_sha</text></g>
+<g transform="translate(164,230)"><rect width="103" height="22" rx="6" fill="#161D27" stroke="#2D3746" stroke-width="1"/><text x="51.5" y="15.0" text-anchor="middle" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Retry Caps</text></g>
 </g>
 <g transform="translate(1096,560)">
 <rect width="388" height="264" rx="8" fill="#1C2532" stroke="#313E50" stroke-width="1"/>
@@ -184,10 +184,10 @@
 <text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Fresh Node Context Windows</text>
 <text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Each DAG node executes in a clean, bounded</text>
 <text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">context window seeded strictly with verified</text>
-<text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">upstream artifacts and kbkit state slices.</text>
-<text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Prevents multi-turn context rot and cross-task</text>
-<text x="16" y="128" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">hallucination bleed.</text>
-<g transform="translate(16,230)"><rect width="132" height="22" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="66.0" y="15.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Zero Context Rot</text></g>
+<text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">upstream artifacts.</text>
+<text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">No conversation history carries over</text>
+<text x="16" y="128" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">between steps.</text>
+<g transform="translate(16,230)"><rect width="132" height="22" rx="6" fill="#122236" stroke="#254B78" stroke-width="1"/><text x="66.0" y="15.0" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Fresh Context</text></g>
 <g transform="translate(156,230)"><rect width="110" height="22" rx="6" fill="#161D27" stroke="#2D3746" stroke-width="1"/><text x="55.0" y="15.0" text-anchor="middle" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Bounded State</text></g>
 </g>
 <g transform="translate(1500,560)">
@@ -195,19 +195,19 @@
 <rect x="0" y="0" width="3" height="264" rx="1.5" fill="#58A6FF"/>
 <text x="16" y="26" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">03</text>
 <text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Verification-Gated Transitions</text>
-<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Downstream nodes remain blocked until</text>
-<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">RedMachine mutation proofs and kbkit</text>
-<text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">integrity checks return green receipts.</text>
+<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Downstream steps stay blocked until</text>
+<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">the step's commit gate passes: a</text>
+<text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">mutation check on the changed lines.</text>
 <text x="16" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Diagnoses gate failures explicitly rather</text>
 <text x="16" y="128" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">than looping blindly.</text>
-<g transform="translate(16,230)"><rect width="125" height="22" rx="6" fill="#211933" stroke="#463173" stroke-width="1"/><text x="62.5" y="15.0" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Proof-Gated DAG</text></g>
+<g transform="translate(16,230)"><rect width="125" height="22" rx="6" fill="#211933" stroke="#463173" stroke-width="1"/><text x="62.5" y="15.0" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Commit-Gated DAG</text></g>
 <g transform="translate(149,230)"><rect width="140" height="22" rx="6" fill="#2B2111" stroke="#5C451E" stroke-width="1"/><text x="70.0" y="15.0" text-anchor="middle" fill="#E3B341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Hard Halt on Fail</text></g>
 </g>
 
 <g transform="translate(1920, 516)">
   <rect width="576" height="324" rx="10" fill="#161D27" stroke="#523E1D" stroke-width="1.5"/>
   <text x="20" y="30" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="800">Breaker Box</text>
-  <text x="164" y="29" fill="#E3B341" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Native Memory &amp; Model HUD</text>
+  <text x="164" y="29" fill="#E3B341" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Memory &amp; Model HUD · In Development</text>
 </g>
 
 <g transform="translate(1940,560)">
@@ -234,7 +234,7 @@
 <g>
   <line x1="1288" y1="840" x2="1288" y2="868" stroke="#58A6FF" stroke-width="2" marker-end="url(#arrow-cyan)" marker-start="url(#arrow-cyan)"/>
   <rect x="48" y="868" width="2464" height="32" rx="8" fill="#122236" stroke="#2D5A8E" stroke-width="1.5"/>
-  <text x="1280" y="889" text-anchor="middle" fill="#79C0FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">UNIFORM MCP TOOL &amp; CONTEXT BUS · READ-ONLY STATE, DETERMINISTIC MUTATION RECEIPTS &amp; VERBATIM RETRIEVAL</text>
+  <text x="1280" y="889" text-anchor="middle" fill="#79C0FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">LOCAL TOOLS · READ-ONLY MCP (kbkit) · MUTATION RECEIPTS · VERBATIM RETRIEVAL</text>
 
   <!-- Vertical drop lines to Tier 03 columns (centers at 448, 1280, 2112) -->
   <line x1="448" y1="900" x2="448" y2="916" stroke="#BC8CFF" stroke-width="2" marker-end="url(#arrow-violet)"/>
@@ -246,7 +246,7 @@
 <g transform="translate(48, 916)">
   <rect width="2464" height="468" rx="12" fill="#10151D" stroke="#263140" stroke-width="1.2"/>
   <text x="20" y="26" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">TIER 03 · DETERMINISTIC VERIFICATION, CANONICAL PROJECT MEMORY &amp; FORENSIC RETRIEVAL</text>
-  <text x="2444" y="26" text-anchor="end" fill="#7D8997" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Single-Binary Rust Engines · Verbatim Sourced Evidence · Zero Heuristic Passes</text>
+  <text x="2444" y="26" text-anchor="end" fill="#7D8997" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Single-Binary Rust Tools · Verbatim Sourced Evidence · Receipts You Can Re-Run</text>
 </g>
 
 
@@ -262,29 +262,29 @@
 <rect x="0" y="0" width="3" height="118" rx="1.5" fill="#BC8CFF"/>
 <text x="16" y="26" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">01</text>
 <text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Targeted Diff Mutation Engine</text>
-<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Mutates only changed lines in git diffs (+ to -, &gt; to &lt;, boundary shifts) across Rust,</text>
-<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Python, JS/TS, Go, and Swift—exposing hollow tests that pass broken logic.</text>
+<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Breaks only the changed lines of a git diff (+ to -, &gt; to &lt;, boundary shifts) in Rust,</text>
+<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Python, JS/TS and Go, with Swift in preview—exposing tests that pass broken logic.</text>
 <g transform="translate(16,84)"><rect width="154" height="22" rx="6" fill="#211933" stroke="#463173" stroke-width="1"/><text x="77.0" y="15.0" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">KILLED vs. SURVIVED</text></g>
-<g transform="translate(178,84)"><rect width="183" height="22" rx="6" fill="#161D27" stroke="#2D3746" stroke-width="1"/><text x="91.5" y="15.0" text-anchor="middle" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Multi-Language AST/Diff</text></g>
+<g transform="translate(178,84)"><rect width="183" height="22" rx="6" fill="#161D27" stroke="#2D3746" stroke-width="1"/><text x="91.5" y="15.0" text-anchor="middle" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Text-Level Line Breaks</text></g>
 </g>
 <g transform="translate(84,1126)">
 <rect width="748" height="108" rx="8" fill="#1C2532" stroke="#313E50" stroke-width="1"/>
 <rect x="0" y="0" width="3" height="108" rx="1.5" fill="#BC8CFF"/>
 <text x="16" y="26" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">02</text>
-<text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Deterministic Proof Receipts (CLI &amp; MCP)</text>
-<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Emits SHA-256-chained proof_id receipts over CLI and MCP;</text>
+<text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Deterministic Proof Receipts (CLI)</text>
+<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Emits SHA-256-chained proof_id receipts from the CLI;</text>
 <text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">a run is confirmed by re-running with --expect ID.</text>
 <g transform="translate(16,74)"><rect width="140" height="22" rx="6" fill="#211933" stroke="#463173" stroke-width="1"/><text x="70.0" y="15.0" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">proof_id Receipts</text></g>
-<g transform="translate(164,74)"><rect width="183" height="22" rx="6" fill="#12261E" stroke="#23573A" stroke-width="1"/><text x="91.5" y="15.0" text-anchor="middle" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Zero Self-Certification</text></g>
+<g transform="translate(164,74)"><rect width="183" height="22" rx="6" fill="#12261E" stroke="#23573A" stroke-width="1"/><text x="91.5" y="15.0" text-anchor="middle" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">No AI Inside</text></g>
 </g>
 <g transform="translate(84,1246)">
 <rect width="748" height="106" rx="8" fill="#1C2532" stroke="#313E50" stroke-width="1"/>
 <rect x="0" y="0" width="3" height="106" rx="1.5" fill="#E3B341"/>
 <text x="16" y="26" fill="#E3B341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">03</text>
-<text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Gate-Retrospective Meta-Audit</text>
-<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Audits review gates, linters, and CI rules against historical escape defects to</text>
-<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">prevent governance checks from decaying into rubber-stamp theater.</text>
-<g transform="translate(16,72)"><rect width="183" height="22" rx="6" fill="#2B2111" stroke="#5C451E" stroke-width="1"/><text x="91.5" y="15.0" text-anchor="middle" fill="#E3B341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Anti-Theater Governance</text></g>
+<text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Gate Retrospective (public_good, CC0)</text>
+<text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">A published pattern for auditing review gates: ungated commits,</text>
+<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">duplicate or thin reviews, and drift.</text>
+<g transform="translate(16,72)"><rect width="183" height="22" rx="6" fill="#2B2111" stroke="#5C451E" stroke-width="1"/><text x="91.5" y="15.0" text-anchor="middle" fill="#E3B341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Open Pattern · CC0</text></g>
 </g>
 
 <g transform="translate(876, 952)">
@@ -298,10 +298,10 @@
 <rect width="768" height="174" rx="8" fill="#1C2532" stroke="#313E50" stroke-width="1"/>
 <rect x="0" y="0" width="3" height="174" rx="1.5" fill="#BC8CFF"/>
 <text x="16" y="26" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">01</text>
-<text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Four-View Canonical Record + Venture Registry</text>
+<text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">Four-View Canonical Record</text>
 <text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">• By Project (structural module containment)  ·  By Topic (cross-cutting A–M synthesis)</text>
 <text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">• Keyword Index (canonical terms)               ·  Lineage (dated decision &amp; prompt provenance)</text>
-<text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">• Non-xete venture registry with read-only secondary workstation mirror for resilient recovery.</text>
+<text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">• OTHER_PROJECTS.md: one pointer entry per venture outside the project.</text>
 <g transform="translate(16,140)"><rect width="89" height="22" rx="6" fill="#211933" stroke="#463173" stroke-width="1"/><text x="44.5" y="15.0" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">By Project</text></g>
 <g transform="translate(113,140)"><rect width="74" height="22" rx="6" fill="#211933" stroke="#463173" stroke-width="1"/><text x="37.0" y="15.0" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">By Topic</text></g>
 <g transform="translate(195,140)"><rect width="52" height="22" rx="6" fill="#211933" stroke="#463173" stroke-width="1"/><text x="26.0" y="15.0" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Index</text></g>
@@ -313,7 +313,7 @@
 <text x="16" y="26" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">02</text>
 <text x="42" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700">kbkit Rust Control Binary &amp; Verbatim MCP Search</text>
 <text x="16" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Lints cross-file references, dates, and secrets; verifies SHA-256 hashes of rule documents;</text>
-<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">records every state mutation in an append-only Merkle ingest log; and serves verbatim,</text>
+<text x="16" y="68" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">logs every ingest in an append-only hash chain with a Merkle root; and serves verbatim,</text>
 <text x="16" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">source-attributed retrieval over read-only MCP and local HTTP endpoints.</text>
 <g transform="translate(16,136)"><rect width="205" height="22" rx="6" fill="#2B2111" stroke="#5C451E" stroke-width="1"/><text x="102.5" y="15.0" text-anchor="middle" fill="#E3B341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Reference/Date/Secret Lint</text></g>
 <g transform="translate(229,136)"><rect width="125" height="22" rx="6" fill="#12261E" stroke="#23573A" stroke-width="1"/><text x="62.5" y="15.0" text-anchor="middle" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Rule Hash-Check</text></g>
@@ -326,7 +326,7 @@
   <text x="172" y="29" fill="#BC8CFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Local Forensic Discovery Engine</text>
 </g>
 
-<g transform="translate(2308,964)"><rect width="187" height="24" rx="6" fill="#211933" stroke="#463173" stroke-width="1"/><text x="93.5" y="16.0" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">RUST ENGINE · ZERO PYTHON</text></g>
+<g transform="translate(2308,964)"><rect width="187" height="24" rx="6" fill="#211933" stroke="#463173" stroke-width="1"/><text x="93.5" y="16.0" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">V11 IN DEVELOPMENT · RUST</text></g>
 <g transform="translate(1728,996)">
 <rect width="368" height="134" rx="8" fill="#1C2532" stroke="#313E50" stroke-width="1"/>
 <rect x="0" y="0" width="3" height="134" rx="1.5" fill="#BC8CFF"/>
@@ -372,7 +372,7 @@
   <rect width="748" height="64" rx="8" fill="#1C2532" stroke="#313E50" stroke-width="1"/>
   <text x="16" y="25" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700">Native Local Ingestion &amp; Slim UI + Opt-In MCP:</text>
   <text x="346" y="25" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">PDF with OCR, Word, Outlook .pst/.ost, Excel, PowerPoint, RTF</text>
-  <text x="16" y="48" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Quotes passages verbatim with citations, never LLM conclusions · Zero default network egress</text>
+  <text x="16" y="48" fill="#9BA7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Public build is 0.2.x · Quotes passages verbatim with citations, never LLM conclusions</text>
 </g>
 
 
