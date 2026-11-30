@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 300 100.0" width="300" height="100" role="img" aria-label="Canonical KB &amp; kbkit: Project State &amp; Provenance Ledger. LIVE · MERKLE INGEST LOG. Tap to open." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title>Canonical KB &amp; kbkit: Project State &amp; Provenance Ledger. LIVE · MERKLE INGEST LOG. Tap to open.</title>
+<rect x="0" y="0" width="296" height="96" rx="12" fill="#11161f" stroke="#a855f7" stroke-opacity="0.6"/>
+<rect x="0" y="12" width="3" height="72" rx="1.5" fill="#a855f7"/>
+<text x="16" y="22" fill="#a855f7" font-size="8" font-weight="700" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.4">TIER 03 · VERIFICATION, PROJECT MEMORY &amp; RETRIEVAL</text>
+<text x="16" y="45" fill="#f8fafc" font-size="17" font-weight="700" letter-spacing="-0.2">Canonical KB &amp; kbkit</text>
+<text x="16" y="61.5" fill="#94a3b8" font-size="10.5">Project State &amp; Provenance Ledger</text>
+<rect x="16" y="70.5" width="146.8" height="16" rx="8" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.55" stroke-width="0.7"/>
+<circle cx="25" cy="78.5" r="2.2" fill="#22c55e"/>
+<text x="31" y="81.6" fill="#22c55e" font-size="8" font-weight="700" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.3">LIVE · MERKLE INGEST LOG</text>
+<circle cx="270" cy="48" r="12" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<path d="M265 46 L270 51 L275 46" fill="none" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

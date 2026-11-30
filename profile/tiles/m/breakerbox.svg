@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 300 100.0" width="300" height="100" role="img" aria-label="Breaker Box: Memory &amp; Model HUD. IN DEVELOPMENT. Tap to open." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title>Breaker Box: Memory &amp; Model HUD. IN DEVELOPMENT. Tap to open.</title>
+<rect x="0" y="0" width="296" height="96" rx="12" fill="#11161f" stroke="#0ea5e9" stroke-opacity="0.6"/>
+<rect x="0" y="12" width="3" height="72" rx="1.5" fill="#0ea5e9"/>
+<text x="16" y="22" fill="#0ea5e9" font-size="8" font-weight="700" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.4">TIER 02 · LOCAL BOUNDARY · ZERO DEFAULT EGRESS</text>
+<text x="16" y="45" fill="#f8fafc" font-size="17" font-weight="700" letter-spacing="-0.2">Breaker Box</text>
+<text x="16" y="61.5" fill="#94a3b8" font-size="10.5">Memory &amp; Model HUD</text>
+<rect x="16" y="70.5" width="92.3" height="16" rx="8" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="0.7"/>
+<circle cx="25" cy="78.5" r="2.2" fill="#f59e0b"/>
+<text x="31" y="81.6" fill="#f59e0b" font-size="8" font-weight="700" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.3">IN DEVELOPMENT</text>
+<circle cx="270" cy="48" r="12" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<path d="M265 46 L270 51 L275 46" fill="none" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

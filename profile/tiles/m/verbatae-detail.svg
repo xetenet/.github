@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 300 582.5" width="300" height="582" role="img" aria-label="01 Concord · Semantic Search. Meaning-based conceptual search across local corpora; returns strictly verbatim passages with file/page/OCR citations. 02 Chronos · Dated Timelines. Extracts and orders every dated event chronologically with exact word-for-word quotes across mixed document sets. 03 Lacuna · Gap Detection. Searches for what isn&#x27;t there: missing records, broken sequences, and unfulfilled obligations, without guessing. 04 Entity Views · Any Noun. Isolates timelines and transaction logs for any person, place, or thing (people, agents, orgs, locations, objects). Native Local Ingestion &amp; Slim UI + Opt-In MCP. PDF with OCR, Word, Outlook .pst/.ost, Excel, PowerPoint, RTF. Public build is 0.2.x. Quotes passages verbatim with citations, never LLM conclusions." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title>01 Concord · Semantic Search. Meaning-based conceptual search across local corpora; returns strictly verbatim passages with file/page/OCR citations. 02 Chronos · Dated Timelines. Extracts and orders every dated event chronologically with exact word-for-word quotes across mixed document sets. 03 Lacuna · Gap Detection. Searches for what isn&#x27;t there: missing records, broken sequences, and unfulfilled obligations, without guessing. 04 Entity Views · Any Noun. Isolates timelines and transaction logs for any person, place, or thing (people, agents, orgs, locations, objects). Native Local Ingestion &amp; Slim UI + Opt-In MCP. PDF with OCR, Word, Outlook .pst/.ost, Excel, PowerPoint, RTF. Public build is 0.2.x. Quotes passages verbatim with citations, never LLM conclusions.</title>
+<rect x="0" y="0" width="296" height="578.5" rx="12" fill="#0d121a" stroke="#8b5cf6" stroke-opacity="0.75"/>
+<text x="14" y="26" fill="#8b5cf6" font-size="11.5" font-weight="700">01 Concord · Semantic Search</text>
+<text x="14" y="42.5" fill="#cbd5e1" font-size="10.5">Meaning-based conceptual search across local</text>
+<text x="14" y="57.0" fill="#cbd5e1" font-size="10.5">corpora; returns strictly verbatim passages</text>
+<text x="14" y="71.5" fill="#cbd5e1" font-size="10.5">with file/page/OCR citations.</text>
+<rect x="14.0" y="81.5" width="109.2" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="93.8" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Zero Paraphrasing</text>
+<text x="14" y="127.5" fill="#8b5cf6" font-size="11.5" font-weight="700">02 Chronos · Dated Timelines</text>
+<text x="14" y="144.0" fill="#cbd5e1" font-size="10.5">Extracts and orders every dated event</text>
+<text x="14" y="158.5" fill="#cbd5e1" font-size="10.5">chronologically with exact word-for-word</text>
+<text x="14" y="173.0" fill="#cbd5e1" font-size="10.5">quotes across mixed document sets.</text>
+<rect x="14.0" y="183.0" width="120.4" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="195.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Verbatim Chronology</text>
+<text x="14" y="229.0" fill="#8b5cf6" font-size="11.5" font-weight="700">03 Lacuna · Gap Detection</text>
+<text x="14" y="245.5" fill="#cbd5e1" font-size="10.5">Searches for what isn&#x27;t there: missing</text>
+<text x="14" y="260.0" fill="#cbd5e1" font-size="10.5">records, broken sequences, and unfulfilled</text>
+<text x="14" y="274.5" fill="#cbd5e1" font-size="10.5">obligations, without guessing.</text>
+<rect x="14.0" y="284.5" width="109.2" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="296.8" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Omission Findings</text>
+<text x="14" y="330.5" fill="#8b5cf6" font-size="11.5" font-weight="700">04 Entity Views · Any Noun</text>
+<text x="14" y="347.0" fill="#cbd5e1" font-size="10.5">Isolates timelines and transaction logs for</text>
+<text x="14" y="361.5" fill="#cbd5e1" font-size="10.5">any person, place, or thing (people, agents,</text>
+<text x="14" y="376.0" fill="#cbd5e1" font-size="10.5">orgs, locations, objects).</text>
+<rect x="14.0" y="386.0" width="137.2" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="398.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Person · Place · Thing</text>
+<text x="14" y="432.0" fill="#8b5cf6" font-size="11.5" font-weight="700">Native Local Ingestion &amp; Slim UI + Opt-In</text>
+<text x="14" y="448.0" fill="#8b5cf6" font-size="11.5" font-weight="700">MCP</text>
+<text x="14" y="464.5" fill="#cbd5e1" font-size="10.5">PDF with OCR, Word, Outlook .pst/.ost, Excel,</text>
+<text x="14" y="479.0" fill="#cbd5e1" font-size="10.5">PowerPoint, RTF.</text>
+<text x="14" y="496.5" fill="#cbd5e1" font-size="10.5">Public build is 0.2.x. Quotes passages</text>
+<text x="14" y="511.0" fill="#cbd5e1" font-size="10.5">verbatim with citations, never LLM</text>
+<text x="14" y="525.5" fill="#cbd5e1" font-size="10.5">conclusions.</text>
+<rect x="14" y="540.5" width="268" height="24" rx="5" fill="#2e1065" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="0.7"/>
+<text x="148.0" y="555.7" text-anchor="middle" fill="#e2e8f0" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.3">Verbatim Sourced Evidence</text>
+</svg>

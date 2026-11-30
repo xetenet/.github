@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 300 122.0" width="300" height="122" role="img" aria-label="XETENET system architecture: Sovereign Execution, Verification and Settlement. Non-custodial, checkable receipts, local first." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title>XETENET system architecture: Sovereign Execution, Verification and Settlement. Non-custodial, checkable receipts, local first.</title>
+<rect x="0" y="0" width="296" height="118" rx="12" fill="#090c10" stroke="#334155" stroke-opacity="0.8"/>
+<text x="16" y="28" fill="#93c5fd" font-size="8.5" font-weight="700" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="1.6">XETENET · SYSTEM ARCHITECTURE</text>
+<text x="16" y="52" fill="#f8fafc" font-size="17" font-weight="700" letter-spacing="-0.2">Sovereign Execution,</text>
+<text x="16" y="72" fill="#f8fafc" font-size="17" font-weight="700" letter-spacing="-0.2">Verification &amp; Settlement</text>
+<rect x="16.0" y="86" width="82.9" height="17" rx="8.5" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.55" stroke-width="0.7"/>
+<text x="23.0" y="97.6" fill="#22c55e" font-size="8" font-weight="700" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.3">NON-CUSTODIAL</text>
+<rect x="104.9" y="86" width="56.4" height="17" rx="8.5" fill="#ec4899" fill-opacity="0.12" stroke="#ec4899" stroke-opacity="0.55" stroke-width="0.7"/>
+<text x="111.9" y="97.6" fill="#ec4899" font-size="8" font-weight="700" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.3">RECEIPTS</text>
+<rect x="167.3" y="86" width="72.3" height="17" rx="8.5" fill="#3b82f6" fill-opacity="0.12" stroke="#3b82f6" stroke-opacity="0.55" stroke-width="0.7"/>
+<text x="174.3" y="97.6" fill="#3b82f6" font-size="8" font-weight="700" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.3">LOCAL FIRST</text>
+</svg>
