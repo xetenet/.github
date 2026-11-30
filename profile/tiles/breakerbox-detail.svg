@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 366 255.0" width="366" height="255.0" role="img" aria-label="01 Native Swift Menu-Bar Monitor. Native macOS menu-bar utility showing live unified memory pressure and the memory footprint of each loaded local model. 02 Model Switching &amp; Overload Breaker. Shows, switches and resizes local model servers from the menu bar; warns when memory runs tight, then trips on overload." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title>01 Native Swift Menu-Bar Monitor. Native macOS menu-bar utility showing live unified memory pressure and the memory footprint of each loaded local model. 02 Model Switching &amp; Overload Breaker. Shows, switches and resizes local model servers from the menu bar; warns when memory runs tight, then trips on overload.</title>
+<rect x="0" y="0" width="362" height="251.0" rx="12" fill="#0d121a" stroke="#0ea5e9" stroke-opacity="0.75"/>
+<text x="14" y="26" fill="#0ea5e9" font-size="11.5" font-weight="700">01 Native Swift Menu-Bar Monitor</text>
+<text x="14" y="42.5" fill="#cbd5e1" font-size="10.5">Native macOS menu-bar utility showing live unified memory</text>
+<text x="14" y="57.0" fill="#cbd5e1" font-size="10.5">pressure and the memory footprint of each loaded local</text>
+<text x="14" y="71.5" fill="#cbd5e1" font-size="10.5">model.</text>
+<rect x="14.0" y="81.5" width="81.2" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="93.8" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Native Swift</text>
+<rect x="100.2" y="81.5" width="103.6" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="107.2" y="93.8" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Memory Telemetry</text>
+<text x="14" y="127.5" fill="#0ea5e9" font-size="11.5" font-weight="700">02 Model Switching &amp; Overload Breaker</text>
+<text x="14" y="144.0" fill="#cbd5e1" font-size="10.5">Shows, switches and resizes local model servers from the</text>
+<text x="14" y="158.5" fill="#cbd5e1" font-size="10.5">menu bar; warns when memory runs tight, then trips on</text>
+<text x="14" y="173.0" fill="#cbd5e1" font-size="10.5">overload.</text>
+<rect x="14.0" y="183.0" width="103.6" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="195.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Model Sub Panels</text>
+<rect x="122.6" y="183.0" width="103.6" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="129.6" y="195.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Overload Breaker</text>
+<rect x="14" y="213.0" width="334" height="24" rx="5" fill="#082f49" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="0.7"/>
+<text x="181.0" y="228.2" text-anchor="middle" fill="#e2e8f0" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.3">Local Memory Control</text>
+</svg>

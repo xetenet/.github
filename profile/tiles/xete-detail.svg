@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 366 400.0" width="366" height="400.0" role="img" aria-label="01 Encrypted Negotiation &amp; Untrusted-Text Labels. X25519 + AES-256-GCM end-to-end encrypted relay; the relay sees sender, recipient, time and subject. Text written by a server or RPC endpoint is returned under an untrusted label, apart from the client&#x27;s own. 02 Atomic On-Chain Settlement &amp; Live OTC. Immutable settlement program: a deposit only the depositor and beneficiary keys can move. Upgradeable OTC swap program: both legs clear in one transaction. In production: live mainnet NFT OTC desk. 03 Clients &amp; Hardware Key Custody. Solana Mobile app on the Solana dApp Store, with Seed Vault signing and a user-supplied Helius RPC key. One messaging key across desktop House Elf, the browser inbox, and uvx xete-mcp." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title>01 Encrypted Negotiation &amp; Untrusted-Text Labels. X25519 + AES-256-GCM end-to-end encrypted relay; the relay sees sender, recipient, time and subject. Text written by a server or RPC endpoint is returned under an untrusted label, apart from the client&#x27;s own. 02 Atomic On-Chain Settlement &amp; Live OTC. Immutable settlement program: a deposit only the depositor and beneficiary keys can move. Upgradeable OTC swap program: both legs clear in one transaction. In production: live mainnet NFT OTC desk. 03 Clients &amp; Hardware Key Custody. Solana Mobile app on the Solana dApp Store, with Seed Vault signing and a user-supplied Helius RPC key. One messaging key across desktop House Elf, the browser inbox, and uvx xete-mcp.</title>
+<rect x="0" y="0" width="362" height="396.0" rx="12" fill="#0d121a" stroke="#22c55e" stroke-opacity="0.75"/>
+<text x="14" y="26" fill="#22c55e" font-size="11.5" font-weight="700">01 Encrypted Negotiation &amp; Untrusted-Text Labels</text>
+<text x="14" y="42.5" fill="#cbd5e1" font-size="10.5">X25519 + AES-256-GCM end-to-end encrypted relay; the relay</text>
+<text x="14" y="57.0" fill="#cbd5e1" font-size="10.5">sees sender, recipient, time and subject. Text written by</text>
+<text x="14" y="71.5" fill="#cbd5e1" font-size="10.5">a server or RPC endpoint is returned under an untrusted</text>
+<text x="14" y="86.0" fill="#cbd5e1" font-size="10.5">label, apart from the client&#x27;s own.</text>
+<rect x="14.0" y="96.0" width="126.0" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="108.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">X25519 + AES-256-GCM</text>
+<rect x="145.0" y="96.0" width="98.0" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="152.0" y="108.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Untrusted Label</text>
+<text x="14" y="142.0" fill="#22c55e" font-size="11.5" font-weight="700">02 Atomic On-Chain Settlement &amp; Live OTC</text>
+<text x="14" y="158.5" fill="#cbd5e1" font-size="10.5">Immutable settlement program: a deposit only the depositor</text>
+<text x="14" y="173.0" fill="#cbd5e1" font-size="10.5">and beneficiary keys can move. Upgradeable OTC swap</text>
+<text x="14" y="187.5" fill="#cbd5e1" font-size="10.5">program: both legs clear in one transaction. In</text>
+<text x="14" y="202.0" fill="#cbd5e1" font-size="10.5">production: live mainnet NFT OTC desk.</text>
+<rect x="14.0" y="212.0" width="109.2" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="224.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Atomic Settlement</text>
+<rect x="128.2" y="212.0" width="126.0" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="135.2" y="224.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Live Mainnet NFT OTC</text>
+<text x="14" y="258.0" fill="#22c55e" font-size="11.5" font-weight="700">03 Clients &amp; Hardware Key Custody</text>
+<text x="14" y="274.5" fill="#cbd5e1" font-size="10.5">Solana Mobile app on the Solana dApp Store, with Seed</text>
+<text x="14" y="289.0" fill="#cbd5e1" font-size="10.5">Vault signing and a user-supplied Helius RPC key. One</text>
+<text x="14" y="303.5" fill="#cbd5e1" font-size="10.5">messaging key across desktop House Elf, the browser inbox,</text>
+<text x="14" y="318.0" fill="#cbd5e1" font-size="10.5">and uvx xete-mcp.</text>
+<rect x="14.0" y="328.0" width="120.4" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="340.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Hardware Seed Vault</text>
+<rect x="139.4" y="328.0" width="92.4" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="146.4" y="340.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">BYO Helius RPC</text>
+<rect x="236.8" y="328.0" width="81.2" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="243.8" y="340.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">uvx xete-mcp</text>
+<rect x="14" y="358.0" width="334" height="24" rx="5" fill="#052e16" stroke="#22c55e" stroke-opacity="0.45" stroke-width="0.7"/>
+<text x="181.0" y="373.2" text-anchor="middle" fill="#e2e8f0" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.3">E2EE Relay &amp; Atomic Settlement MCP</text>
+</svg>
