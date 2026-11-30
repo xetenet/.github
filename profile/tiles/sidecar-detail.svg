@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 366 255.0" width="439" height="306" role="img" aria-label="01 Asynchronous Escalation &amp; Blocker Queue. Workers park unresolved edge cases, approvals, and structured multiple-choice decisions here instead of stalling pipelines or guessing silently. 02 Background Offload &amp; Context Hygiene. Spawns background capture agents for mid-session ideas and stray tasks, keeping the active worker&#x27;s context window strictly focused on execution." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title>01 Asynchronous Escalation &amp; Blocker Queue. Workers park unresolved edge cases, approvals, and structured multiple-choice decisions here instead of stalling pipelines or guessing silently. 02 Background Offload &amp; Context Hygiene. Spawns background capture agents for mid-session ideas and stray tasks, keeping the active worker&#x27;s context window strictly focused on execution.</title>
+<rect x="0" y="0" width="362" height="251.0" rx="12" fill="#0d121a" stroke="#6366f1" stroke-opacity="0.75"/>
+<text x="14" y="26" fill="#6366f1" font-size="11.5" font-weight="700">01 Asynchronous Escalation &amp; Blocker Queue</text>
+<text x="14" y="42.5" fill="#cbd5e1" font-size="10.5">Workers park unresolved edge cases, approvals, and</text>
+<text x="14" y="57.0" fill="#cbd5e1" font-size="10.5">structured multiple-choice decisions here instead of</text>
+<text x="14" y="71.5" fill="#cbd5e1" font-size="10.5">stalling pipelines or guessing silently.</text>
+<rect x="14.0" y="81.5" width="137.2" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="93.8" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Human-in-the-Loop Gate</text>
+<rect x="156.2" y="81.5" width="120.4" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="163.2" y="93.8" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Parked, Not Guessed</text>
+<text x="14" y="127.5" fill="#6366f1" font-size="11.5" font-weight="700">02 Background Offload &amp; Context Hygiene</text>
+<text x="14" y="144.0" fill="#cbd5e1" font-size="10.5">Spawns background capture agents for mid-session ideas and</text>
+<text x="14" y="158.5" fill="#cbd5e1" font-size="10.5">stray tasks, keeping the active worker&#x27;s context window</text>
+<text x="14" y="173.0" fill="#cbd5e1" font-size="10.5">strictly focused on execution.</text>
+<rect x="14.0" y="183.0" width="109.2" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="195.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Context Isolation</text>
+<rect x="128.2" y="183.0" width="114.8" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="135.2" y="195.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Async Task Capture</text>
+<rect x="14" y="213.0" width="334" height="24" rx="5" fill="#1e1b4b" stroke="#6366f1" stroke-opacity="0.45" stroke-width="0.7"/>
+<text x="181.0" y="228.2" text-anchor="middle" fill="#e2e8f0" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.3">Parked, Not Guessed</text>
+</svg>

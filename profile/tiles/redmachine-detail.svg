@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 366 327.5" width="439" height="393" role="img" aria-label="01 Targeted Diff Mutation Engine. Breaks only the changed lines of a git diff (+ to -, &gt; to &lt;, boundary shifts) in Rust, Python, JS/TS and Go, with Swift in preview, exposing tests that pass broken logic. 02 Deterministic Proof Receipts (CLI). Emits SHA-256-chained proof_id receipts from the CLI; a run is confirmed by re-running with --expect ID. 03 Gate Retrospective (public_good, CC0). A published pattern for auditing review gates: ungated commits, duplicate or thin reviews, and drift." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title>01 Targeted Diff Mutation Engine. Breaks only the changed lines of a git diff (+ to -, &gt; to &lt;, boundary shifts) in Rust, Python, JS/TS and Go, with Swift in preview, exposing tests that pass broken logic. 02 Deterministic Proof Receipts (CLI). Emits SHA-256-chained proof_id receipts from the CLI; a run is confirmed by re-running with --expect ID. 03 Gate Retrospective (public_good, CC0). A published pattern for auditing review gates: ungated commits, duplicate or thin reviews, and drift.</title>
+<rect x="0" y="0" width="362" height="323.5" rx="12" fill="#0d121a" stroke="#ec4899" stroke-opacity="0.75"/>
+<text x="14" y="26" fill="#ec4899" font-size="11.5" font-weight="700">01 Targeted Diff Mutation Engine</text>
+<text x="14" y="42.5" fill="#cbd5e1" font-size="10.5">Breaks only the changed lines of a git diff (+ to -, &gt; to</text>
+<text x="14" y="57.0" fill="#cbd5e1" font-size="10.5">&lt;, boundary shifts) in Rust, Python, JS/TS and Go, with</text>
+<text x="14" y="71.5" fill="#cbd5e1" font-size="10.5">Swift in preview, exposing tests that pass broken logic.</text>
+<rect x="14.0" y="81.5" width="120.4" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="93.8" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">KILLED vs. SURVIVED</text>
+<rect x="139.4" y="81.5" width="137.2" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="146.4" y="93.8" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Text-Level Line Breaks</text>
+<text x="14" y="127.5" fill="#ec4899" font-size="11.5" font-weight="700">02 Deterministic Proof Receipts (CLI)</text>
+<text x="14" y="144.0" fill="#cbd5e1" font-size="10.5">Emits SHA-256-chained proof_id receipts from the CLI; a</text>
+<text x="14" y="158.5" fill="#cbd5e1" font-size="10.5">run is confirmed by re-running with --expect ID.</text>
+<rect x="14.0" y="168.5" width="109.2" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="180.8" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">proof_id Receipts</text>
+<rect x="128.2" y="168.5" width="81.2" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="135.2" y="180.8" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">No AI Inside</text>
+<text x="14" y="214.5" fill="#ec4899" font-size="11.5" font-weight="700">03 Gate Retrospective (public_good, CC0)</text>
+<text x="14" y="231.0" fill="#cbd5e1" font-size="10.5">A published pattern for auditing review gates: ungated</text>
+<text x="14" y="245.5" fill="#cbd5e1" font-size="10.5">commits, duplicate or thin reviews, and drift.</text>
+<rect x="14.0" y="255.5" width="114.8" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="267.8" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Open Pattern · CC0</text>
+<rect x="14" y="285.5" width="334" height="24" rx="5" fill="#500724" stroke="#ec4899" stroke-opacity="0.45" stroke-width="0.7"/>
+<text x="181.0" y="300.7" text-anchor="middle" fill="#e2e8f0" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.3">Receipts You Can Re-Run</text>
+</svg>

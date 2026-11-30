@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 300 400.0" width="300" height="400" role="img" aria-label="01 Hash-Locked Plans. Locks each plan by the SHA-256 of its step list before node dispatch; models cannot rewrite their own acceptance criteria mid-run. Hard retry caps bound every step. 02 Fresh Node Context Windows. Each DAG node executes in a clean, bounded context window seeded strictly with verified upstream artifacts. No conversation history carries over between steps. 03 Verification-Gated Transitions. Downstream steps stay blocked until the step&#x27;s commit gate passes: a mutation check on the changed lines. Diagnoses gate failures explicitly rather than looping blindly." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title>01 Hash-Locked Plans. Locks each plan by the SHA-256 of its step list before node dispatch; models cannot rewrite their own acceptance criteria mid-run. Hard retry caps bound every step. 02 Fresh Node Context Windows. Each DAG node executes in a clean, bounded context window seeded strictly with verified upstream artifacts. No conversation history carries over between steps. 03 Verification-Gated Transitions. Downstream steps stay blocked until the step&#x27;s commit gate passes: a mutation check on the changed lines. Diagnoses gate failures explicitly rather than looping blindly.</title>
+<rect x="0" y="0" width="296" height="396.0" rx="12" fill="#0d121a" stroke="#3b82f6" stroke-opacity="0.75"/>
+<text x="14" y="26" fill="#3b82f6" font-size="11.5" font-weight="700">01 Hash-Locked Plans</text>
+<text x="14" y="42.5" fill="#cbd5e1" font-size="10.5">Locks each plan by the SHA-256 of its step</text>
+<text x="14" y="57.0" fill="#cbd5e1" font-size="10.5">list before node dispatch; models cannot</text>
+<text x="14" y="71.5" fill="#cbd5e1" font-size="10.5">rewrite their own acceptance criteria mid-run.</text>
+<text x="14" y="86.0" fill="#cbd5e1" font-size="10.5">Hard retry caps bound every step.</text>
+<rect x="14.0" y="96.0" width="58.8" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="108.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">plan_sha</text>
+<rect x="77.8" y="96.0" width="70.0" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="84.8" y="108.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Retry Caps</text>
+<text x="14" y="142.0" fill="#3b82f6" font-size="11.5" font-weight="700">02 Fresh Node Context Windows</text>
+<text x="14" y="158.5" fill="#cbd5e1" font-size="10.5">Each DAG node executes in a clean, bounded</text>
+<text x="14" y="173.0" fill="#cbd5e1" font-size="10.5">context window seeded strictly with verified</text>
+<text x="14" y="187.5" fill="#cbd5e1" font-size="10.5">upstream artifacts. No conversation history</text>
+<text x="14" y="202.0" fill="#cbd5e1" font-size="10.5">carries over between steps.</text>
+<rect x="14.0" y="212.0" width="86.8" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="224.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Fresh Context</text>
+<rect x="105.8" y="212.0" width="86.8" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="112.8" y="224.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Bounded State</text>
+<text x="14" y="258.0" fill="#3b82f6" font-size="11.5" font-weight="700">03 Verification-Gated Transitions</text>
+<text x="14" y="274.5" fill="#cbd5e1" font-size="10.5">Downstream steps stay blocked until the step&#x27;s</text>
+<text x="14" y="289.0" fill="#cbd5e1" font-size="10.5">commit gate passes: a mutation check on the</text>
+<text x="14" y="303.5" fill="#cbd5e1" font-size="10.5">changed lines. Diagnoses gate failures</text>
+<text x="14" y="318.0" fill="#cbd5e1" font-size="10.5">explicitly rather than looping blindly.</text>
+<rect x="14.0" y="328.0" width="103.6" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="21.0" y="340.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Commit-Gated DAG</text>
+<rect x="122.6" y="328.0" width="109.2" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.7"/>
+<text x="129.6" y="340.3" fill="#93c5fd" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace">Hard Halt on Fail</text>
+<rect x="14" y="358.0" width="268" height="24" rx="5" fill="#172554" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="0.7"/>
+<text x="148.0" y="373.2" text-anchor="middle" fill="#e2e8f0" font-size="9" font-family="'SF Mono',ui-monospace,Menlo,Consolas,'Roboto Mono',monospace" letter-spacing="0.3">Hash-Locked Plans · Commit-Gated Steps</text>
+</svg>
